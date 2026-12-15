@@ -19,7 +19,9 @@ I build production software end to end: AI-assisted operations platforms and MCP
 - **TailorJob / G2SCV** ([tailorjob.app](https://tailorjob.app)) — AI CV platform: FastAPI, production RAG, ATS scoring, LaTeX/PDF rendering, Langfuse observability.
 - **Game Spot** (Feb–Apr 2026) — gaming-venue booking SaaS + Expo/React Native app with payments and Apple Wallet passes.
 
-Cairo-based, open to remote roles worldwide and relocation with sponsorship. Portfolio: [mikawi.org](https://mikawi.org) · LinkedIn: [linkedin.com/in/mikawi](https://www.linkedin.com/in/mikawi)
+Cairo-based, open to remote roles worldwide and relocation with sponsorship.
+
+I'm open to helping people with my knowledge, and I love creating software. Portfolio: [mikawi.org](https://mikawi.org) · LinkedIn: [linkedin.com/in/mikawi](https://www.linkedin.com/in/mikawi)
 
 ---
 
