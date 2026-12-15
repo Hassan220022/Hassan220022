@@ -28,10 +28,15 @@ I'm open to helping people with my knowledge, and I love creating software. Port
 ### Tech I use
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,js,nextjs,react,c,cpp,html,css,bash,linux,docker,git,github,githubactions,supabase,postgres,redis,cloudflare,figma" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,js,nextjs,react,nodejs,html,css,tailwind,bash,linux,docker,git,github,githubactions,supabase,postgres,redis,cloudflare,nginx,figma,vscode" alt="skills" />
 </p>
 
-Python · FastAPI · TypeScript · Next.js · React Native / Expo · Capacitor · Postgres / Supabase · Docker · CI/CD · Cloudflare · LLM APIs · MCP · RAG
+**Languages:** Python · TypeScript · JavaScript · SQL · C/C++
+**Backend:** FastAPI · Node.js · REST APIs · Postgres / Supabase · Redis
+**Frontend & Mobile:** Next.js · React · React Native / Expo · Capacitor · Tailwind CSS
+**AI:** LLM APIs · MCP (Model Context Protocol) · RAG · embeddings / vector search · Langfuse observability · AI security review
+**DevOps & Cloud:** Docker · CI/CD · GitHub Actions · Cloudflare (Workers, Tunnel, DNS) · Linux / Proxmox · Railway
+**Product:** Apple/Google Wallet passes · Paymob payments · WhatsApp Business API · Arabic RTL
 
 ---
 
