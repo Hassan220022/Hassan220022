@@ -1,10 +1,8 @@
-## Software Engineer
+## Hassan Sherif Mikawi
 
-![gitartwork](gitartwork.svg)
-
-<h1 align="center">Hi, I'm ....</h1>
-<h3 align="center">Computer Engineering graduate from the Arab Academy for Science, Technology & Maritime Transport</h3>
-<p align="center">AI Security & full-stack software engineer from Egypt.</p>
+<h1 align="center">Hi, I'm Mikawi</h1>
+<h3 align="center">Software Engineer @ Orange Egypt · Co-Founder @ Dingly</h3>
+<p align="center">AI/LLM systems, React Native mobile, and full-stack products — built and shipped from Cairo, Egypt.</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=hassan220022&label=Profile%20views&color=0e75b6&style=flat" alt="hassan220022 profile views" />
@@ -14,40 +12,24 @@
 
 ### About me
 
-I build secure AI workflows, backend systems, mobile apps, and automation tools. My work spans LLM/RAG products, MCP tooling, FastAPI, Supabase, Flutter/Expo, telecom operations tooling, and systems projects in C/C++.
+I build production software end to end: AI-assisted operations platforms and MCP-enabled workflows at Orange Egypt (10,500+ telecom sites, with IT controls and AI security review), plus live SaaS products I co-founded and run.
 
-I like turning messy product or operational problems into working software: map the domain, design the backend contract, build the client workflow, secure the important boundaries, and validate it with real usage.
+- **Dingly** ([dingly.win](https://dingly.win)) — cafe order-status notifications + cross-branch Apple/Google Wallet loyalty, live on App Store and Google Play, full Arabic RTL, WhatsApp Business API.
+- **DFTR** ([dftr.dev](https://dftr.dev)) — restaurant POS/ERP: React + Capacitor iOS/Android, offline mode, kitchen/floor/dispatch screens, thermal print bridge, Proxmox + Cloudflare Tunnel.
+- **TailorJob / G2SCV** ([tailorjob.app](https://tailorjob.app)) — AI CV platform: FastAPI, production RAG, ATS scoring, LaTeX/PDF rendering, Langfuse observability.
+- **Game Spot** (Feb–Apr 2026) — gaming-venue booking SaaS + Expo/React Native app with payments and Apple Wallet passes.
 
----
-
-### What I build
-
-- Secure AI and AppSec workflows.
-- Full-stack SaaS and mobile products.
-- Backend automation, APIs, dashboards, and data workflows.
-- Telecom operations tools for alarms, BDT validation, and backup-time analysis.
-- Systems projects: compilers, shells, embedded work, simulations, and terminal apps.
-
----
-
-### Featured work
-
-| Project | What it shows |
-| --- | --- |
-| G2SCV | AI-powered CV platform with FastAPI, RAG, Supabase, ATS scoring, and PDF generation. |
-| Game Spot | Gaming venue booking SaaS/mobile platform with provider operations, payments, QR check-in, and analytics. |
-| [Flex Programming Language](https://github.com/Flex-Language) | AI-assisted programming language with parser, evaluator, web IDE, VS Code extension, and chatbot. |
-| [Akwarr](https://github.com/Hassan220022/akwarr) | Python API shim for Radarr/Sonarr and Jellyseerr Arabic Akwam downloads. |
-| [OptiVista](https://github.com/Hassan220022/OptiVista) | AR-enhanced mobile e-commerce experience for eyewear shopping. |
-| [Quran Mobile App](https://github.com/Hassan220022/quran_moblie_app) | Flutter app for Quran reading, bookmarks, audio, prayer times, search, and themes. |
+Cairo-based, open to remote roles worldwide and relocation with sponsorship. Portfolio: [mikawi.org](https://mikawi.org) · LinkedIn: [linkedin.com/in/mikawi](https://www.linkedin.com/in/mikawi)
 
 ---
 
 ### Tech I use
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,js,nextjs,react,dart,flutter,c,cpp,java,html,css,bash,linux,docker,nginx,git,github,githubactions,supabase,postgres,redis,firebase,cloudflare,figma,arduino,pytorch,tensorflow" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,js,nextjs,react,c,cpp,html,css,bash,linux,docker,git,github,githubactions,supabase,postgres,redis,cloudflare,figma" alt="skills" />
 </p>
+
+Python · FastAPI · TypeScript · Next.js · React Native / Expo · Capacitor · Postgres / Supabase · Docker · CI/CD · Cloudflare · LLM APIs · MCP · RAG
 
 ---
 
@@ -60,8 +42,7 @@ I like turning messy product or operational problems into working software: map 
   <a href="https://www.linkedin.com/in/mikawi" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-mikawi-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" />
   </a>
-  <a href="https://www.instagram.com/hassan_sherif____/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-hassan__sherif____-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="instagram" />
+  <a href="https://mikawi.org" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-mikawi.org-green?style=for-the-badge" alt="portfolio" />
   </a>
 </p>
-
